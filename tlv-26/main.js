@@ -21,7 +21,7 @@ const BOOT_LINES = [
   { t: "  [config] threat_level = elevated", c: "log-warn", d: 124 },
   { t: "", c: "log-dim", d: 132 },
   { t: "  seeding entropy pool ................ [ OK ]", c: "log-ok", d: 138 },
-  { t: "  initializing registration system .... [ OK ]", c: "log-ok", d: 148 },
+  { t: "  loading forum archive ............... [ OK ]", c: "log-ok", d: 148 },
   { t: "  establishing secure comms ........... [ OK ]", c: "log-ok", d: 158 },
   { t: "", c: "log-dim", d: 166 },
   { t: "  all systems nominal — launching session...", c: "log-ok", d: 184 },
@@ -81,7 +81,7 @@ function updateClock() {
   if (!el) return;
   // November 22, 2026 09:00 IST (Tel Aviv, UTC+2)
   const diff = new Date("2026-11-22T09:00:00+02:00") - Date.now();
-  if (diff <= 0) { el.textContent = "[ LIVE ]"; return; }
+  if (diff <= 0) { el.textContent = "[ ENDED 22.11 ]"; return; }
   const d = Math.floor(diff / 86400000);
   const h = Math.floor((diff % 86400000) / 3600000);
   const m = Math.floor((diff % 3600000) / 60000);
